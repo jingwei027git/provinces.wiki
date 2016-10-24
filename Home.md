@@ -43,3 +43,4 @@
 1. [Wiki 中華人民共和国の行政区分](https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E3%81%AE%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%88%86)
 1. [Wiki Provinces_of_China](https://en.wikipedia.org/wiki/Provinces_of_China)
 1. [中華郵政](http://www.post.gov.tw/post/internet/Postal/index.jsp?ID=208)
+1. [Wiki カナダの州](https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8A%E3%83%80%E3%81%AE%E5%B7%9E)
