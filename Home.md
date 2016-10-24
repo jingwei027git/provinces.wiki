@@ -18,25 +18,27 @@
 
 ## Examples
 
-`{`  
-　`"name": {`  
-　　`"common": "Guangdong Province",`  
-　　`"native": {`  
-　　　`"zh_CN": {`  
-　　　　`"common": "广东省"`  
-　　　`}`  
-　　`}`  
-　`},`  
-　`"code": "GD",`  
-　`"translations": {`  
-　　`"zh_TW": {`  
-　　　`"common": "廣東省"`  
-　　`},`  
-　　`"ja_JP": {`  
-　　　`"common": "広東省"`  
-　　`}`  
-　`}`  
-`}`
+```
+{
+　"name": {
+　　"common": "Guangdong Province",
+　　"native": {
+　　　"zh_CN": {
+　　　　"common": "广东省"
+　　　}
+　　}
+　},
+　"code": "GD",
+　"translations": {
+　　"zh_TW": {
+　　　"common": "廣東省"
+　　},
+　　"ja_JP": {
+　　　"common": "広東省"
+　　}
+　}
+}
+```
 
 ## Reference
 1. [GitHub mledoze/countries](https://github.com/mledoze/countries)
