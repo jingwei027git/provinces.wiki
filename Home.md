@@ -21,24 +21,69 @@
 
 ```
 {
-　"name": {
-　　"common": "Guangdong Province",
-　　"native": {
-　　　"zh_CN": {
-　　　　"common": "广东省"
-　　　}
-　　}
-　},
-　"countryCca2": "CN",
-　"cca2": "GD",
-　"translations": {
-　　"zh_TW": {
-　　　"common": "廣東省"
-　　},
-　　"ja_JP": {
-　　　"common": "広東省"
-　　}
-　}
+	"name": {
+		"common": "Florida",
+		"native": {
+			"en_US": {
+				"common": "Florida"
+			}
+		}
+	},
+	"cca2": "FL",
+    "country": "US",
+	"translations": {
+		"zh_CN": {
+			"common": "佛罗里达州"
+		},
+		"zh_TW": {
+			"common": "佛羅里達州"
+		},
+		"ja_JP": {
+			"common": "フロリダ州"
+		}
+	}
+}
+
+{
+	"name": {
+		"common": "New Taipei City",
+		"native": {
+			"zh_TW": {
+				"common": "新北市"
+			}
+		}
+	},
+	"cca2": "31",
+    "country": "TW",
+	"translations": {
+		"zh_CN": {
+			"common": "新北市"
+		},
+		"ja_JP": {
+			"common": "新北市"
+		}
+	}
+}
+
+{
+	"name": {
+		"common": "Guangdong Province",
+		"native": {
+			"zh_CN": {
+				"common": "广东省"
+			}
+		}
+	},
+	"cca2": "GD",
+    "country": "CN",
+	"translations": {
+		"zh_TW": {
+			"common": "廣東省"
+		},
+		"ja_JP": {
+			"common": "広東省"
+		}
+	}
 }
 ```
 
