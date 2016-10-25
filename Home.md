@@ -1,4 +1,4 @@
-# Simple Countries & Provinces for TAIWAN
+# Simple Provinces
 
 ## Provinces data
 
@@ -11,6 +11,7 @@
   * native
     * key: lang - 所屬的語系
       * common - 該語系的名稱
+* countryCca2 - 屬於那一個國家的二碼代碼
 * cca2 - 二碼的代碼
 * translations
   * key: lang - 其它語言的語系
@@ -28,7 +29,8 @@
 　　　}
 　　}
 　},
-　"code": "GD",
+　"countryCca2": "GD",
+　"cca2": "GD",
 　"translations": {
 　　"zh_TW": {
 　　　"common": "廣東省"
