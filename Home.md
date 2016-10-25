@@ -93,3 +93,4 @@
 1. [Wiki Provinces_of_China](https://en.wikipedia.org/wiki/Provinces_of_China)
 1. [中華郵政](http://www.post.gov.tw/post/internet/Postal/index.jsp?ID=208)
 1. [Wiki カナダの州](https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8A%E3%83%80%E3%81%AE%E5%B7%9E)
+1. [美國州名譯名一覽表](http://catweb.ncl.edu.tw/class2007/b12_ref06.pdf)
