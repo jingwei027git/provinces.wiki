@@ -29,7 +29,7 @@
 　　　}
 　　}
 　},
-　"countryCca2": "GD",
+　"countryCca2": "CN",
 　"cca2": "GD",
 　"translations": {
 　　"zh_TW": {
